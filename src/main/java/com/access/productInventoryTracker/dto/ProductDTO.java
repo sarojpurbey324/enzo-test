@@ -7,7 +7,12 @@ public class ProductDTO {
     private String category;
     private boolean available;
 
+
     // Constructor, getters and setters
+
+    public ProductDTO() {
+    }
+
     public ProductDTO(Long id, String name, double price, String category, boolean available) {
         this.id = id;
         this.name = name;
